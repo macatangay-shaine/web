@@ -2,453 +2,1549 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Portfolio | Shaine Carla P. Macatangay</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Shaine Carla P. Macatangay — Front-End Developer & UI/UX Designer. Academic case studies in Computer Vision, Full-Stack Scheduling, Edge Crowd Analytics, and Smart Agriculture."
+  />
+  <title>Shaine Macatangay — Front-End &amp; UI/UX Portfolio</title>
 
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <!-- Google Fonts: Editorial Condensed Display, Serif Script Accent, Clean Sans, Monospace -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
 
-  <!-- Styles -->
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Header -->
-  <header class="site-header">
-    <div class="header-container">
-      <div class="brand">Welcome! Shaine here.</div>
-      <a class="cta-button" href="#contact">Get in touch</a>
-      <nav class="nav">
-        <a href="#about" class="nav-link">About</a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Editorial Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Shaine Macatangay home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">SHAINE <span class="brand-slash">/</span> DEV</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#selected-work" class="nav-link">Work</a>
+        <a href="#case-studies" class="nav-link">Case Studies</a>
+        <a href="#github-audit" class="nav-link">GitHub Audit</a>
         <a href="#resume" class="nav-link">Resume</a>
-        <a href="#work" class="nav-link">Work</a>
+        <a href="#contact" class="nav-link nav-link-cta">
+          <span>Let's Talk</span>
+          <span aria-hidden="true">↗</span>
+        </a>
       </nav>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="hero" id="home">
-    <div class="hero-container">
-      <div class="hero-content">
-        <div class="hero-text">
-          <span class="hero-subtitle">Design • Code • Research</span>
-          <h1 class="hero-title">Shaine Macatangay</h1>
-          <p class="hero-description">
-            I’m an aspiring front-end developer and UI/UX designer who loves crafting creative, user-friendly interfaces. My goal is to make designs that look great, feel intuitive, and are easy for anyone to navigate.
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="mono-tag">PORTFOLIO / 2026</span>
+            <span class="eyebrow-divider" aria-hidden="true">//</span>
+            <span class="mono-muted">BS COMPUTER SCIENCE — LSPU 4A</span>
+          </div>
+
+          <div class="hero-title-wrap">
+            <span class="hero-script" aria-hidden="true">Creative</span>
+            <h1 id="hero-heading" class="hero-title">
+              INTERFACES<br />
+              BUILT WITH<br />
+              CHARACTER<span class="accent-dot" aria-hidden="true">.</span>
+            </h1>
+          </div>
+
+          <p class="hero-lead">
+            I’m <strong>Shaine Carla P. Macatangay</strong>—a front-end developer and UI/UX designer
+            turning complex academic systems in computer vision, campus scheduling, and machine
+            learning into clear, responsive web experiences.
           </p>
+
           <div class="hero-actions">
-            <a href="#work" class="btn-primary">View My Work</a>
-            <a href="#contact" class="btn-secondary">Let's Connect</a>
+            <a href="#case-studies" class="btn btn-dark">
+              <span>Explore Case Studies</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              href="https://github.com/macatangay-shaine"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              <span>GitHub Audit (10 Repos)</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <dl class="hero-meta-strip" aria-label="Portfolio highlights">
+            <div class="meta-cell">
+              <dt>REPOS AUDITED</dt>
+              <dd>10 Public</dd>
+            </div>
+            <div class="meta-cell">
+              <dt>CORE STACK</dt>
+              <dd>React · JS · Flask</dd>
+            </div>
+            <div class="meta-cell">
+              <dt>FOCUS</dt>
+              <dd>UI/UX &amp; Applied AI</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Playful Visual Stage: Editorial Frame + Folder & 3D Keycap Stickers -->
+        <div class="hero-stage" aria-label="Portrait and interactive project stickers">
+          <!-- Tactile 3D Keycap Stickers (Image 2 inspiration) -->
+          <div class="keycap keycap-yellow" aria-hidden="true">
+            <span class="keycap-top">UI</span>
+          </div>
+          <div class="keycap keycap-blue" aria-hidden="true">
+            <span class="keycap-top">&lt;/&gt;</span>
+          </div>
+          <div class="keycap keycap-teal" aria-hidden="true">
+            <span class="keycap-top">CV</span>
+          </div>
+
+          <!-- Floating Folder Stickers (Image 1 inspiration) -->
+          <a href="#case-study-01" class="folder-sticker folder-pink">
+            <span class="folder-tab"></span>
+            <span class="folder-body">
+              <span class="folder-num">01</span>
+              <span class="folder-name">cvlab_106</span>
+            </span>
+          </a>
+
+          <a href="#case-study-02" class="folder-sticker folder-peach">
+            <span class="folder-tab"></span>
+            <span class="folder-body">
+              <span class="folder-num">02</span>
+              <span class="folder-name">ed_rms</span>
+            </span>
+          </a>
+
+          <a href="#case-study-03" class="folder-sticker folder-sky">
+            <span class="folder-tab"></span>
+            <span class="folder-body">
+              <span class="folder-num">03</span>
+              <span class="folder-name">shembot_v2</span>
+            </span>
+          </a>
+
+          <a href="#case-study-04" class="folder-sticker folder-lime">
+            <span class="folder-tab"></span>
+            <span class="folder-body">
+              <span class="folder-num">04</span>
+              <span class="folder-name">verdantia</span>
+            </span>
+          </a>
+
+          <!-- Framed Portrait Card -->
+          <div class="portrait-frame">
+            <div class="portrait-topbar" aria-hidden="true">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="portrait-file">shaine_macatangay.jpg</span>
+            </div>
+            <div class="portrait-media">
+              <img
+                src="images/profile.jpg"
+                alt="Portrait of Shaine Carla P. Macatangay"
+                class="portrait-img"
+              />
+            </div>
+            <div class="portrait-caption">
+              <span class="caption-name">SHAINE MACATANGAY</span>
+              <span class="cursor-pill" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M4 2l16 10-7 2-3 7z" />
+                </svg>
+                <span>DESIGN + CODE</span>
+              </span>
+            </div>
           </div>
         </div>
-        <div class="hero-visual">
-          <div class="profile-container">
-            <div class="profile-accent"></div>
-            <img src="images/unnamed.jpg"
-                 alt="Shaine Macatangay portrait" class="profile-image"/>
-          </div>
-          <div class="floating-elements">
-            <div class="floating-card card-1">UI/UX</div>
-            <div class="floating-card card-2">Frontend</div>
-            <div class="floating-card card-3">Research</div>
-          </div>
-        </div>
+      </div>
+    </section>
+
+    <!-- Teal Marquee Ticker Strip (Image 3 inspiration) -->
+    <div class="ticker-band" aria-hidden="true">
+      <div class="ticker-track">
+        <span>FRONTEND ARCHITECTURE</span>
+        <span class="ticker-sep">/</span>
+        <span>UI/UX SYSTEMS</span>
+        <span class="ticker-sep">/</span>
+        <span>COMPUTER VISION LABS</span>
+        <span class="ticker-sep">/</span>
+        <span>FULL-STACK CONTRIBUTIONS</span>
+        <span class="ticker-sep">/</span>
+        <span>////</span>
+        <span class="ticker-sep">/</span>
+        <span>FRONTEND ARCHITECTURE</span>
+        <span class="ticker-sep">/</span>
+        <span>UI/UX SYSTEMS</span>
+        <span class="ticker-sep">/</span>
+        <span>COMPUTER VISION LABS</span>
+        <span class="ticker-sep">/</span>
+        <span>FULL-STACK CONTRIBUTIONS</span>
+        <span class="ticker-sep">/</span>
+        <span>////</span>
       </div>
     </div>
-  </section>
 
-  <!-- About -->
-  <section id="about" class="about-section">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-content">
-          <div class="section-header">
-            <span class="section-subtitle">Get to know me</span>
-            <h2 class="section-title">Hello, I'm Shaine!</h2>
+    <!-- Selected Work Grid (Image 3 01/02/03 Editorial Cards) -->
+    <section id="selected-work" class="section selected-work" aria-labelledby="selected-heading">
+      <div class="container">
+        <div class="section-bar">
+          <div>
+            <span class="mono-eyebrow">SELECTED ACADEMIC WORK</span>
+            <h2 id="selected-heading" class="section-heading">FEATURED PROJECTS</h2>
           </div>
-          <div class="about-text">
-            <p class="about-intro">
-              A passionate 3rd-year Computer Science student at LSPU – Santa Cruz Campus, 
-              specializing in creating digital experiences that matter.
-            </p>
-            <p>
-              On a journey to blend creative design with front-end development, focusing on clean, intuitive interfaces, UI/UX principles, prototyping, and modern, responsive websites that are both functional and delightful to use.
-            <div class="career-goal">
-              <h4>Career Vision</h4>
-              <p>
-                To become a leading front-end developer who bridges the gap between design and technology, 
-                creating interfaces that set new standards for user experience.
-              </p>
-            </div>
-          </div>
+          <a href="#case-studies" class="inline-jump">
+            <span>READ CASE STUDIES</span>
+            <span aria-hidden="true">↓</span>
+          </a>
         </div>
-        <div class="about-sidebar">
-          <div class="info-card">
-            <div class="avatar-container">
-              <div class="birth-badge">Student</div>
-              <img src="images/profile.jpg" 
-                   alt="Shaine profile" class="avatar"/>
-              <div class="status-badge">Born on October 02, 2004</div>
+
+        <div class="work-cards-grid">
+          <!-- Card 01 -->
+          <article class="work-card reveal">
+            <div class="work-card-head">
+              <span class="card-index">01</span>
+              <button
+                type="button"
+                class="card-expand-btn"
+                data-project="cvlab"
+                aria-label="Quick inspect CVLAB.106 project details"
+              >
+                +
+              </button>
             </div>
-          </div>
-          <div class="contact-info-card">
-            <h4>Contact Information</h4>
-            <div class="contact-list">
-              <a href="mailto:macatangayshaine34@gmail.com" class="contact-item">
-                <span class="contact-icon">📧</span>
-                <span>macatangayshaine34@gmail.com</span>
-              </a>
-              <a href="tel:+639770550369" class="contact-item">
-                <span class="contact-icon">📱</span>
-                <span>+63 977 055 0369</span>
-              </a>
-              <div class="contact-item">
-                <span class="contact-icon">📍</span>
-                <span>Pagsanjan, Laguna, Philippines</span>
-              </div>
-              <div class="contact-item">
-                <span class="contact-icon">🇵🇭</span>
-                <span>Filipino</span>
+            <div class="work-visual visual-cvlab" aria-hidden="true">
+              <div class="mock-browser">
+                <div class="mock-dots"><span></span><span></span><span></span></div>
+                <div class="mock-cv-grid">
+                  <div class="mock-chip pink">LAB 01 · PIXELS</div>
+                  <div class="mock-chip dark">LAB 02 · EDGES</div>
+                  <div class="mock-chip teal">LAB 06 · YOLO11</div>
+                  <div class="mock-chip peach">LAB 07 · SEG</div>
+                </div>
+                <div class="mock-wave">OpenCV.js Live Pipeline</div>
               </div>
             </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+            <div class="work-card-foot">
+              <div>
+                <h3>
+                  <a href="#case-study-01">CVLAB.106 — PURRCEPTION</a>
+                </h3>
+                <p class="work-tags">SOLE AUTHOR · OPENCV.JS · 37 COMMITS</p>
+              </div>
+              <a
+                href="https://macatangay-shaine.github.io/cvlab-106-purrception-sheyn/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="arrow-link"
+                aria-label="Open CVLAB.106 live demo"
+              >
+                ↗
+              </a>
+            </div>
+          </article>
 
-  <!-- Resume -->
-  <section id="resume" class="resume-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-subtitle">My journey</span>
-        <h2 class="section-title">Experience & Education</h2>
-      </div>
-      <div class="resume-grid">
-        <div class="resume-card">
-          <h3>Education</h3>
-          <div class="timeline">
-            <div class="timeline-item">
-              <div class="timeline-marker"></div>
-              <div class="timeline-content">
-                <span class="timeline-period">2023 – Present</span>
-                <h4>BS Computer Science</h4>
-                <p>LSPU, Santa Cruz Campus</p>
-                <div class="tags">
-                  <span class="tag">Major in IS</span>
-                  <span class="tag">UI/UX</span>
-                  <span class="tag">Frontend</span>
+          <!-- Card 02 -->
+          <article class="work-card reveal">
+            <div class="work-card-head">
+              <span class="card-index">02</span>
+              <button
+                type="button"
+                class="card-expand-btn"
+                data-project="edrms"
+                aria-label="Quick inspect Educational RMS project details"
+              >
+                +
+              </button>
+            </div>
+            <div class="work-visual visual-edrms" aria-hidden="true">
+              <div class="mock-app">
+                <div class="mock-nav-pill">
+                  <span>EduRMS v1</span>
+                  <span class="mock-bell">🔔 4</span>
+                </div>
+                <div class="mock-bars">
+                  <span style="height: 48%"></span>
+                  <span style="height: 82%"></span>
+                  <span style="height: 65%"></span>
+                  <span style="height: 92%"></span>
+                </div>
+                <div class="mock-status-row">
+                  <span>Signals + REST</span>
+                  <span>Saturation UI</span>
                 </div>
               </div>
             </div>
-            <div class="timeline-item">
-              <div class="timeline-marker"></div>
-              <div class="timeline-content">
-                <span class="timeline-period">2021 – 2023</span>
-                <h4>STEM Strand</h4>
-                <p>Laguna Senior High School</p>
+            <div class="work-card-foot">
+              <div>
+                <h3>
+                  <a href="#case-study-02">EDUCATIONAL RMS</a>
+                </h3>
+                <p class="work-tags">FULL-STACK · REACT 19 + DJANGO · 14 COMMITS</p>
+              </div>
+              <a
+                href="https://educational-rms.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="arrow-link"
+                aria-label="Open Educational RMS live site"
+              >
+                ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 03 -->
+          <article class="work-card reveal">
+            <div class="work-card-head">
+              <span class="card-index">03</span>
+              <button
+                type="button"
+                class="card-expand-btn"
+                data-project="shembot"
+                aria-label="Quick inspect SHEMBOT v2 project details"
+              >
+                +
+              </button>
+            </div>
+            <div class="work-visual visual-shembot" aria-hidden="true">
+              <div class="mock-cam">
+                <div class="mock-bbox">
+                  <span class="bbox-label">PERSON 0.89</span>
+                </div>
+                <div class="mock-hud">
+                  <span>COUNT: 12</span>
+                  <span>31.6 FPS</span>
+                </div>
               </div>
             </div>
-            <div class="timeline-item">
-              <div class="timeline-marker"></div>
-              <div class="timeline-content">
-                <span class="timeline-period">2017 – 2021</span>
-                <h4>Secondary Education</h4>
-                <p>Pedro Guevara Memorial National HS</p>
+            <div class="work-card-foot">
+              <div>
+                <h3>
+                  <a href="#case-study-03">SHEMBOT v2</a>
+                </h3>
+                <p class="work-tags">UI/UX CONSOLE · MEDIAPIPE · 7 MERGED PRS</p>
+              </div>
+              <a
+                href="https://macatangay-shaine.github.io/Shembot-v.2/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="arrow-link"
+                aria-label="Open SHEMBOT v2 live app"
+              >
+                ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 04 -->
+          <article class="work-card reveal">
+            <div class="work-card-head">
+              <span class="card-index">04</span>
+              <button
+                type="button"
+                class="card-expand-btn"
+                data-project="verdantia"
+                aria-label="Quick inspect Verdantia project details"
+              >
+                +
+              </button>
+            </div>
+            <div class="work-visual visual-verdantia" aria-hidden="true">
+              <div class="mock-garden">
+                <div class="mock-pill-ok">NPK: OPTIMAL</div>
+                <div class="mock-leaf">🌱</div>
+                <div class="mock-garden-sub">ML Crop + KRR Rules</div>
               </div>
             </div>
-            <div class="timeline-item">
-              <div class="timeline-marker"></div>
-              <div class="timeline-content">
-                <span class="timeline-period">2011 – 2017</span>
-                <h4>Elementary Education</h4>
-                <p>Caesar Z. Lanuza Elementary School</p>
+            <div class="work-card-foot">
+              <div>
+                <h3>
+                  <a href="#case-study-04">VERDANTIA ASSISTANT</a>
+                </h3>
+                <p class="work-tags">UI/UX &amp; FLASK · SCIKIT-LEARN · 12 COMMITS</p>
               </div>
+              <a
+                href="https://github.com/macatangay-shaine/Final-Project-ML-KRR-1AY2526---Verdantia---EcoCats---G10"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="arrow-link"
+                aria-label="Open Verdantia GitHub repository"
+              >
+                ↗
+              </a>
             </div>
-          </div>
+          </article>
         </div>
-        
-        <div class="resume-card">
-          <h3>Technical Skills</h3>
-          <div class="skills-section">
-            <div class="skill-category">
-              <h5>Design Tools</h5>
-              <div class="skill-pills">
-                <span class="skill-pill">Figma</span>
-                <span class="skill-pill">Photoshop</span>
-                <span class="skill-pill">Illustrator</span>
-                <span class="skill-pill">Blender</span>
-              </div>
-            </div>
-            <div class="skill-category">
-              <h5>Development</h5>
-              <div class="skill-pills">
-                <span class="skill-pill">HTML</span>
-                <span class="skill-pill">CSS</span>
-              </div>
-            </div>
-            <div class="skill-category">
-              <h5>Design</h5>
-              <div class="skill-pills">
-                <span class="skill-pill">UI/UX Design</span>
-                <span class="skill-pill">Prototyping</span>
-                <span class="skill-pill">User Research</span>
-              </div>
-            </div>
+      </div>
+    </section>
+
+    <!-- Scannable Case Studies Spread (Image 1 Page 2 Layout) -->
+    <section id="case-studies" class="section case-studies-section" aria-labelledby="cases-heading">
+      <div class="container">
+        <div class="section-bar">
+          <div>
+            <span class="mono-eyebrow">DEEP-DIVE BREAKDOWNS</span>
+            <h2 id="cases-heading" class="section-heading">ACADEMIC CASE STUDIES</h2>
+          </div>
+
+          <!-- Filter Bar -->
+          <div class="case-filter-group" role="tablist" aria-label="Filter case studies">
+            <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="all">
+              All (4)
+            </button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="sole">
+              Sole Author
+            </button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="team">
+              Team / Upstream PRs
+            </button>
           </div>
         </div>
 
-        <div class="resume-card">
-          <h3>Soft Skills</h3>
-          <div class="achievements-list">
-            <div class="achievement-item">
-              <div class="achievement-icon">🗣️</div>
-              <div class="achievement-content">
-                <h5>Effective Communication</h5>
+        <div class="case-studies-stack">
+          <!-- CASE STUDY 01 -->
+          <article id="case-study-01" class="case-spread reveal" data-category="sole">
+            <div class="case-left">
+              <div class="case-badge-row">
+                <span class="case-pill">CASE STUDY 01</span>
+                <span class="case-role-badge">SOLE AUTHOR · 37 COMMITS</span>
               </div>
-            </div>
-            <div class="achievement-item">
-              <div class="achievement-icon">⏰</div>
-              <div class="achievement-content">
-                <h5>Time Management</h5>
-              </div>
-            </div>
-            <div class="achievement-item">
-              <div class="achievement-icon">🧩</div>
-              <div class="achievement-content">
-                <h5>Problem Solving</h5>
-              </div>
-            </div>
-            <div class="achievement-item">
-              <div class="achievement-icon">🤝</div>
-              <div class="achievement-content">
-                <h5>Teamwork</h5>
-              </div>
-            </div>
-            <div class="achievement-item">
-              <div class="achievement-icon">🎨</div>
-              <div class="achievement-content">
-                <h5>Creativity</h5>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Work -->
-  <section id="work" class="work-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-subtitle">Featured Works</span>
-        <h2 class="section-title">School Projects </h2>
-      </div>
-      <div class="work-grid">
-        <article class="project-card">
-          <div class="project-image">
-            <div class="project-overlay">
-              <span class="project-type">Web Development</span>
-            </div>
-          </div>
-          <div class="project-content">
-            <h4>Athens Bookshop</h4>
-            <p>Modern bookstore website built with semantic HTML, advanced CSS, and vanilla JavaScript featuring smooth animations and responsive design.</p>
-            <div class="project-tech">
-              <span class="tech-tag">HTML</span>
-              <span class="tech-tag">CSS</span>
-              <span class="tech-tag">JavaScript</span>
-            </div>
-          </div>
-        </article>
-        
-        <article class="project-card">
-          <div class="project-image">
-            <div class="project-overlay">
-              <span class="project-type">Mobile App</span>
-            </div>
-          </div>
-          <div class="project-content">
-            <h4>Findify App</h4>
-            <p>Comprehensive furniture e-commerce application with cart management, wishlist functionality, and seamless checkout experience.</p>
-            <div class="project-tech">
-              <span class="tech-tag">React</span>
-              <span class="tech-tag">UI/UX</span>
-              <span class="tech-tag">E-commerce</span>
-            </div>
-          </div>
-        </article>
-        
-        <article class="project-card">
-          <div class="project-image">
-            <div class="project-overlay">
-              <span class="project-type">3D Design</span>
-            </div>
-          </div>
-          <div class="project-content">
-            <h4>Open World Krusty Krab</h4>
-            <p>Immersive 3D environment recreation showcasing advanced modeling, texturing, and lighting techniques in Blender.</p>
-            <div class="project-tech">
-              <span class="tech-tag">Blender</span>
-              <span class="tech-tag">3D Modeling</span>
-              <span class="tech-tag">Animation</span>
-            </div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
+              <!-- 3x3 Visual Module Matrix inspired by Image 1 -->
+              <div class="module-bento" aria-label="CVLAB.106 seven laboratory modules">
+                <div class="bento-tile tile-pink">
+                  <span class="bento-num">01</span>
+                  <strong>Image Manipulation</strong>
+                  <small>Pink Pixel Studio</small>
+                </div>
+                <div class="bento-tile">
+                  <span class="bento-num">02</span>
+                  <strong>Edge Detection</strong>
+                  <small>Bee-Line Explorer</small>
+                </div>
+                <div class="bento-tile tile-teal">
+                  <span class="bento-num">03</span>
+                  <strong>Histogram Eq.</strong>
+                  <small>Contrast Workshop</small>
+                </div>
+                <div class="bento-tile">
+                  <span class="bento-num">04</span>
+                  <strong>Feature Detection</strong>
+                  <small>Keypoint Constellation</small>
+                </div>
+                <div class="bento-tile tile-peach">
+                  <span class="bento-num">05</span>
+                  <strong>PCA &amp; Eigenfaces</strong>
+                  <small>Variance Room</small>
+                </div>
+                <div class="bento-tile">
+                  <span class="bento-num">06</span>
+                  <strong>Object Detection</strong>
+                  <small>YOLO11 Deck</small>
+                </div>
+                <div class="bento-tile tile-dark">
+                  <span class="bento-num">07</span>
+                  <strong>Segmentation</strong>
+                  <small>Pixel Territory Atlas</small>
+                </div>
+                <div class="bento-tile">
+                  <span class="bento-num">CI</span>
+                  <strong>GitHub Pages</strong>
+                  <small>Auto-Deploy</small>
+                </div>
+                <div class="bento-tile">
+                  <span class="bento-num">UI</span>
+                  <strong>Draggable Collage</strong>
+                  <small>No Build Step</small>
+                </div>
+              </div>
 
-  <!-- Interests -->
-  <section class="interests-section">
-    <div class="container">
-      <div class="interests-grid">
-        <div class="interests-content">
-          <h3>Beyond the Code</h3>
-          <p>When I'm not designing or coding, you'll find me exploring creative pursuits that inspire my work.</p>
-          <div class="interests-list">
-            <div class="interest-item">
-              <div class="interest-icon">📚</div>
-              <div class="interest-text">
-                <h5>Literature </h5>
-                <p>Reading novels, manga, and manhwa</p>
+              <div class="commit-evidence">
+                <span class="mono-label">VERIFIED COMMIT HIGHLIGHTS</span>
+                <ul>
+                  <li><code>45911cc</code> — Redesigned homepage as interactive visual collage</li>
+                  <li><code>4edc315</code> — Built draggable vision objects on homepage</li>
+                  <li><code>a1a66ce</code> — Added real-life observation guides across all 7 labs</li>
+                </ul>
               </div>
             </div>
-            <div class="interest-item">
-              <div class="interest-icon">🎨</div>
-              <div class="interest-text">
-                <h5>Design Exploration</h5>
-                <p>Discovering new design trends and creative concepts</p>
+
+            <div class="case-right">
+              <div class="case-header">
+                <span class="case-script">Computer Vision</span>
+                <h3>CVLAB.106 — PURRCEPTION.SHEYN</h3>
+                <p class="case-sub">INTERACTIVE LABORATORY PORTFOLIO · CSST106</p>
+              </div>
+
+              <div class="case-block">
+                <h4>THE PROBLEM</h4>
+                <p>
+                  Computer vision coursework typically remains trapped in static Python scripts or
+                  one-off notebooks, making it difficult for students and reviewers to tweak kernels,
+                  inspect intermediate image buffers, or export clean laboratory evidence.
+                </p>
+              </div>
+
+              <div class="case-block">
+                <h4>MY ROLE &amp; APPROACH</h4>
+                <p>
+                  As sole designer and developer, I architected a zero-build static web suite where
+                  every CSST106 laboratory runs live in the browser via OpenCV.js, paired with a
+                  draggable collage landing page, shared accessible lab chrome, and print-ready outputs.
+                </p>
+                <div class="approach-steps" aria-label="Engineering pipeline steps">
+                  <div class="step-box">
+                    <span class="step-icon" aria-hidden="true">◫</span>
+                    <span>COLLAGE UI</span>
+                  </div>
+                  <div class="step-box">
+                    <span class="step-icon" aria-hidden="true">⚙</span>
+                    <span>OPENCV.JS</span>
+                  </div>
+                  <div class="step-box">
+                    <span class="step-icon" aria-hidden="true">✎</span>
+                    <span>LAB GUIDES</span>
+                  </div>
+                  <div class="step-box">
+                    <span class="step-icon" aria-hidden="true">⎙</span>
+                    <span>EXPORT PDF</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="case-block">
+                <h4>TECH STACK</h4>
+                <div class="stack-pills">
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>JavaScript</span>
+                  <span>OpenCV.js</span>
+                  <span>GitHub Actions</span>
+                  <span>GitHub Pages</span>
+                </div>
+              </div>
+
+              <div class="case-block">
+                <h4>OUTCOME &amp; LIVE LINKS</h4>
+                <div class="result-badges">
+                  <div class="stat-pill">
+                    <strong>7 / 7 LABS</strong>
+                    <span>COMPLETE IN BROWSER</span>
+                  </div>
+                  <div class="stat-pill">
+                    <strong>37 COMMITS</strong>
+                    <span>ZERO-BUILD STATIC CI</span>
+                  </div>
+                </div>
+                <div class="case-links">
+                  <a
+                    href="https://macatangay-shaine.github.io/cvlab-106-purrception-sheyn/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-dark btn-sm"
+                  >
+                    Live Lab Suite ↗
+                  </a>
+                  <a
+                    href="https://github.com/macatangay-shaine/cvlab-106-purrception-sheyn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline btn-sm"
+                  >
+                    GitHub Repo ↗
+                  </a>
+                </div>
               </div>
             </div>
-            <div class="interest-item">
-              <div class="interest-icon">🧶</div>
-              <div class="interest-text">
-                <h5>Craft & Miniatures</h5>
-                <p>Creating detailed handmade pieces and miniature worlds</p>
+          </article>
+
+          <!-- CASE STUDY 02 -->
+          <article id="case-study-02" class="case-spread reveal" data-category="team">
+            <div class="case-left">
+              <div class="case-badge-row">
+                <span class="case-pill">CASE STUDY 02</span>
+                <span class="case-role-badge">FULL-STACK CONTRIBUTOR · 14 UPSTREAM COMMITS</span>
+              </div>
+
+              <div class="module-bento" aria-label="Educational RMS shipped features">
+                <div class="bento-tile tile-blue">
+                  <span class="bento-num">API</span>
+                  <strong>Notification Engine</strong>
+                  <small>4 Alert Types + Signals</small>
+                </div>
+                <div class="bento-tile">
+                  <span class="bento-num">UI</span>
+                  <strong>Navbar Bell</strong>
+                  <small>Unread Count Badge</small>
+                </div>
+                <div class="bento-tile tile-peach">
+                  <span class="bento-num">SIM</span>
+                  <strong>Saturation Charts</strong>
+                  <small>Actual vs. Simulated</small>
+                </div>
+                <div class="bento-tile">
+                  <span class="bento-num">LOG</span>
+                  <strong>Simulation Audits</strong>
+                  <small>History + Backup Export</small>
+                </div>
+                <div class="bento-tile tile-teal">
+                  <span class="bento-num">AUTH</span>
+                  <strong>Password Reset</strong>
+                  <small>User Activation Controls</small>
+                </div>
+                <div class="bento-tile">
+                  <span class="bento-num">CRUD</span>
+                  <strong>Booking Modify</strong>
+                  <small>History &amp; Admin Flows</small>
+                </div>
+              </div>
+
+              <div class="commit-evidence">
+                <span class="mono-label">VERIFIED UPSTREAM COMMITS (somarjez/educational-rms)</span>
+                <ul>
+                  <li><code>80e0307</code> — Notification model, Django signals, REST API &amp; React bell panel</li>
+                  <li><code>8603021</code> — Equipment saturation &amp; actual-vs-simulated comparison UI</li>
+                  <li><code>cd4cc4d</code> — Simulation audit logs, backup export &amp; error handling</li>
+                  <li><code>0c66d7b</code> — Secure password reset flow &amp; booking admin enhancements</li>
+                </ul>
               </div>
             </div>
-            <div class="interest-item">
-              <div class="interest-icon">🐱</div>
-              <div class="interest-text">
-                <h5>Cats</h5>
-                <p>Enjoying the company of feline friends</p>
+
+            <div class="case-right">
+              <div class="case-header">
+                <span class="case-script">Full-Stack Systems</span>
+                <h3>EDUCATIONAL RMS</h3>
+                <p class="case-sub">ROOM SCHEDULING, EQUIPMENT &amp; CAPACITY SIMULATION</p>
+              </div>
+
+              <div class="case-block">
+                <h4>THE PROBLEM</h4>
+                <p>
+                  Campus room scheduling and lab equipment reservations suffered from approval delays,
+                  missing status alerts, and zero visibility comparing simulated demand scenarios against
+                  actual equipment utilization.
+                </p>
+              </div>
+
+              <div class="case-block">
+                <h4>MY ROLE &amp; APPROACH</h4>
+                <p>
+                  Contributing directly to the upstream team codebase across both Django and React, I
+                  shipped the real-time notification subsystem (database model, signals, scheduled
+                  reminders, and navbar dropdown UI), built booking modification &amp; secure account
+                  recovery flows, and integrated simulation audit/saturation analytics.
+                </p>
+                <div class="approach-steps" aria-label="Full-stack workflow">
+                  <div class="step-box">
+                    <span class="step-icon" aria-hidden="true">⚡</span>
+                    <span>SIGNALS</span>
+                  </div>
+                  <div class="step-box">
+                    <span class="step-icon" aria-hidden="true">⇄</span>
+                    <span>DRF API</span>
+                  </div>
+                  <div class="step-box">
+                    <span class="step-icon" aria-hidden="true">🔔</span>
+                    <span>REACT UI</span>
+                  </div>
+                  <div class="step-box">
+                    <span class="step-icon" aria-hidden="true">✓</span>
+                    <span>PR MERGE</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="case-block">
+                <h4>TECH STACK</h4>
+                <div class="stack-pills">
+                  <span>React 19</span>
+                  <span>Vite</span>
+                  <span>Zustand</span>
+                  <span>Axios</span>
+                  <span>Django 6</span>
+                  <span>Django REST Framework</span>
+                  <span>PostgreSQL</span>
+                </div>
+              </div>
+
+              <div class="case-block">
+                <h4>OUTCOME &amp; LIVE LINKS</h4>
+                <div class="result-badges">
+                  <div class="stat-pill">
+                    <strong>14 COMMITS</strong>
+                    <span>MERGED UPSTREAM</span>
+                  </div>
+                  <div class="stat-pill">
+                    <strong>END-TO-END</strong>
+                    <span>DJANGO + REACT SHIPPED</span>
+                  </div>
+                </div>
+                <div class="case-links">
+                  <a
+                    href="https://educational-rms.vercel.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-dark btn-sm"
+                  >
+                    Live Deployment ↗
+                  </a>
+                  <a
+                    href="https://github.com/somarjez/educational-rms"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline btn-sm"
+                  >
+                    Upstream Repo ↗
+                  </a>
+                </div>
               </div>
             </div>
-          </div>
-        </div>
-        <div class="quote-card">
-          <blockquote>
-            "Design is not just what it looks like and feels like. Design is how it works."
-          </blockquote>
-          <cite>— Steve Jobs</cite>
+          </article>
+
+          <!-- CASE STUDY 03 -->
+          <article id="case-study-03" class="case-spread reveal" data-category="team">
+            <div class="case-left">
+              <div class="case-badge-row">
+                <span class="case-pill">CASE STUDY 03</span>
+                <span class="case-role-badge">UI/UX CONSOLE LEAD · 7 MERGED PRS</span>
+              </div>
+
+              <div class="module-bento" aria-label="SHEMBOT v2 interface and vision architecture">
+                <div class="bento-tile tile-dark">
+                  <span class="bento-num">CAM</span>
+                  <strong>Camera Console</strong>
+                  <small>Mobile-First HUD</small>
+                </div>
+                <div class="bento-tile tile-teal">
+                  <span class="bento-num">GRID</span>
+                  <strong>Desktop Density</strong>
+                  <small>Normalized Viewport</small>
+                </div>
+                <div class="bento-tile">
+                  <span class="bento-num">PRIV</span>
+                  <strong>100% On-Device</strong>
+                  <small>Zero Frame Uploads</small>
+                </div>
+                <div class="bento-tile tile-pink">
+                  <span class="bento-num">DET</span>
+                  <strong>EfficientDet-Lite0</strong>
+                  <small>MediaPipe TFLite</small>
+                </div>
+                <div class="bento-tile">
+                  <span class="bento-num">LINE</span>
+                  <strong>Entry / Exit</strong>
+                  <small>Capacity &amp; CSV Export</small>
+                </div>
+                <div class="bento-tile">
+                  <span class="bento-num">DOCS</span>
+                  <strong>About &amp; Live Links</strong>
+                  <small>GitHub Pages Deploy</small>
+                </div>
+              </div>
+
+              <div class="commit-evidence">
+                <span class="mono-label">MERGED PULL REQUESTS (kristel1016/Shembot-v.2)</span>
+                <ul>
+                  <li><code>62d0aa6</code> — PR #3: Redesigned live camera console interface</li>
+                  <li><code>a117366</code> — PR #1: Normalized default desktop dashboard density</li>
+                  <li><code>c7b5a6b</code> — PR #5: Implemented About section &amp; privacy overview</li>
+                  <li><code>d588072</code> — PR #6: Documented live deployment in main README</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="case-right">
+              <div class="case-header">
+                <span class="case-script">Edge Vision UI</span>
+                <h3>SHEMBOT v2 — CROWD COUNTER</h3>
+                <p class="case-sub">ON-DEVICE PERSON DETECTION &amp; ENTRY/EXIT ANALYTICS</p>
+              </div>
+
+              <div class="case-block">
+                <h4>THE PROBLEM</h4>
+                <p>
+                  Real-time crowd monitoring apps often stream camera feeds to external servers—raising
+                  privacy risks—while presenting cluttered camera diagnostics that break down across
+                  mobile and desktop viewports.
+                </p>
+              </div>
+
+              <div class="case-block">
+                <h4>MY ROLE &amp; APPROACH</h4>
+                <p>
+                  Collaborating via feature branches and pull requests to upstream, I redesigned the
+                  camera console interface for high-visibility live monitoring, standardized desktop
+                  dashboard density without breaking mobile ergonomics, and authored the About &amp;
+                  documentation structure.
+                </p>
+                <div class="approach-steps" aria-label="Console redesign steps">
+                  <div class="step-box">
+                    <span class="step-icon" aria-hidden="true">▣</span>
+                    <span>CONSOLE UX</span>
+                  </div>
+                  <div class="step-box">
+                    <span class="step-icon" aria-hidden="true">⊞</span>
+                    <span>DENSITY</span>
+                  </div>
+                  <div class="step-box">
+                    <span class="step-icon" aria-hidden="true">◉</span>
+                    <span>LOCAL AI</span>
+                  </div>
+                  <div class="step-box">
+                    <span class="step-icon" aria-hidden="true">↗</span>
+                    <span>GH PAGES</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="case-block">
+                <h4>TECH STACK</h4>
+                <div class="stack-pills">
+                  <span>JavaScript</span>
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>MediaPipe TFLite</span>
+                  <span>PoseLandmarker</span>
+                  <span>Python / ONNX</span>
+                </div>
+              </div>
+
+              <div class="case-block">
+                <h4>OUTCOME &amp; LIVE LINKS</h4>
+                <div class="result-badges">
+                  <div class="stat-pill">
+                    <strong>7 MERGED PRS</strong>
+                    <span>UPSTREAM COLLABORATION</span>
+                  </div>
+                  <div class="stat-pill">
+                    <strong>31.64 FPS</strong>
+                    <span>ON-DEVICE BENCHMARK</span>
+                  </div>
+                </div>
+                <div class="case-links">
+                  <a
+                    href="https://macatangay-shaine.github.io/Shembot-v.2/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-dark btn-sm"
+                  >
+                    Live Camera App ↗
+                  </a>
+                  <a
+                    href="https://github.com/kristel1016/Shembot-v.2"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline btn-sm"
+                  >
+                    Upstream Repo ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- CASE STUDY 04 -->
+          <article id="case-study-04" class="case-spread reveal" data-category="sole">
+            <div class="case-left">
+              <div class="case-badge-row">
+                <span class="case-pill">CASE STUDY 04</span>
+                <span class="case-role-badge">UI/UX &amp; FLASK INTEGRATOR · 12 COMMITS</span>
+              </div>
+
+              <div class="module-bento" aria-label="Verdantia application modules">
+                <div class="bento-tile tile-lime">
+                  <span class="bento-num">ML</span>
+                  <strong>Crop Predictor</strong>
+                  <small>N-P-K + Climate Model</small>
+                </div>
+                <div class="bento-tile">
+                  <span class="bento-num">KRR</span>
+                  <strong>Health Advisor</strong>
+                  <small>Rule-Based Diagnosis</small>
+                </div>
+                <div class="bento-tile tile-peach">
+                  <span class="bento-num">UX</span>
+                  <strong>Status Badges</strong>
+                  <small>OPTIMAL / LOW / HIGH</small>
+                </div>
+                <div class="bento-tile">
+                  <span class="bento-num">TIP</span>
+                  <strong>Growing Tips</strong>
+                  <small>Contextual Care Guide</small>
+                </div>
+                <div class="bento-tile tile-pink">
+                  <span class="bento-num">ART</span>
+                  <strong>Sapling SVG</strong>
+                  <small>Custom Mascot Icons</small>
+                </div>
+                <div class="bento-tile">
+                  <span class="bento-num">SAVE</span>
+                  <strong>Local Profile</strong>
+                  <small>LocalStorage Session</small>
+                </div>
+              </div>
+
+              <div class="commit-evidence">
+                <span class="mono-label">VERIFIED COMMIT HIGHLIGHTS</span>
+                <ul>
+                  <li><code>ad4f89c</code> — Standalone recommendation page, NPK status indicators &amp; tooltips</li>
+                  <li><code>da1d738</code> — Landing &amp; mode selection screens, animations &amp; JS hardening</li>
+                  <li><code>cd4b7ba</code> — Local profile persistence (username + avatar) via LocalStorage</li>
+                  <li><code>66d185a</code> — Contextual growing tips generator rendered on results</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="case-right">
+              <div class="case-header">
+                <span class="case-script">ML + KRR Capstone</span>
+                <h3>VERDANTIA — SMART GARDENING</h3>
+                <p class="case-sub">ECOCATS G10 · CROP ML &amp; RULE-BASED PLANT ADVISOR</p>
+              </div>
+
+              <div class="case-block">
+                <h4>THE PROBLEM</h4>
+                <p>
+                  Beginner home gardeners struggle to interpret raw soil nutrient metrics (N, P, K, pH)
+                  and weather readings, while standalone ML models rarely explain why a plant is
+                  thriving or stressed.
+                </p>
+              </div>
+
+              <div class="case-block">
+                <h4>MY ROLE &amp; APPROACH</h4>
+                <p>
+                  Leading the Flask front-end and UX integration for EcoCats Group 10, I designed
+                  multi-screen flows (landing, mode selector, standalone crop recommender, and health
+                  advisor), built custom SVG mascots and tooltips, and surfaced clear OPTIMAL/LOW/HIGH
+                  diagnostic pills alongside contextual growing tips.
+                </p>
+                <div class="approach-steps" aria-label="Verdantia workflow">
+                  <div class="step-box">
+                    <span class="step-icon" aria-hidden="true">▤</span>
+                    <span>SOIL INPUT</span>
+                  </div>
+                  <div class="step-box">
+                    <span class="step-icon" aria-hidden="true">◈</span>
+                    <span>SKLEARN ML</span>
+                  </div>
+                  <div class="step-box">
+                    <span class="step-icon" aria-hidden="true">⚖</span>
+                    <span>KRR RULES</span>
+                  </div>
+                  <div class="step-box">
+                    <span class="step-icon" aria-hidden="true">✿</span>
+                    <span>CARE TIPS</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="case-block">
+                <h4>TECH STACK</h4>
+                <div class="stack-pills">
+                  <span>Python 3.10+</span>
+                  <span>Flask</span>
+                  <span>scikit-learn</span>
+                  <span>NumPy &amp; Pandas</span>
+                  <span>Jinja2</span>
+                  <span>HTML / CSS / JS</span>
+                </div>
+              </div>
+
+              <div class="case-block">
+                <h4>OUTCOME &amp; LIVE LINKS</h4>
+                <div class="result-badges">
+                  <div class="stat-pill">
+                    <strong>12 COMMITS</strong>
+                    <span>FULL FLASK WEB APP</span>
+                  </div>
+                  <div class="stat-pill">
+                    <strong>HYBRID AI</strong>
+                    <span>ML + RULE REASONING</span>
+                  </div>
+                </div>
+                <div class="case-links">
+                  <a
+                    href="https://github.com/macatangay-shaine/Final-Project-ML-KRR-1AY2526---Verdantia---EcoCats---G10"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-dark btn-sm"
+                  >
+                    GitHub Repo &amp; Docs ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contact -->
-  <section id="contact" class="contact-section">
-    <div class="container">
-      <div class="contact-content">
-        <div class="contact-header">
-          <h2>Let's work together</h2>
-          <p>Ready to bring your next project to life? I'd love to hear about your vision and explore how we can make it reality.</p>
-        </div>
-        <div class="contact-methods">
-          <a href="mailto:macatangayshaine34@gmail.com" class="contact-method">
-            <div class="method-icon">📧</div>
-            <div class="method-content">
-              <h4>Email Me</h4>
-              <span>macatangayshaine34@gmail.com</span>
-            </div>
+    <!-- Dark Ink Capabilities + GitHub Audit Analytics Band (Image 3 Dark Band + Image 1 Analytics) -->
+    <section id="github-audit" class="dark-band" aria-labelledby="audit-heading">
+      <div class="container">
+        <div class="section-bar dark-bar">
+          <div>
+            <span class="mono-eyebrow mono-eyebrow-light">GITHUB AUDIT &amp; CAPABILITIES</span>
+            <h2 id="audit-heading" class="section-heading light">WHAT I BUILD &amp; SHIP</h2>
+          </div>
+          <a
+            href="https://github.com/macatangay-shaine?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-jump light"
+          >
+            <span>VIEW ALL 10 REPOS</span>
+            <span aria-hidden="true">↗</span>
           </a>
-          <a href="tel:+639770550369" class="contact-method">
-            <div class="method-icon">📱</div>
-            <div class="method-content">
-              <h4>Call Me</h4>
-              <span>+63 977 055 0369</span>
-            </div>
-          </a>
-          <div class="contact-method">
-            <div class="method-icon">📍</div>
-            <div class="method-content">
-              <h4>Location</h4>
-              <span>GSIS Subdivision, Brgy. Binan, Pagsanjan, Laguna</span>
-            </div>
-          </div>
         </div>
-        <div class="social-links">
-          <div class="social-group">
-            <strong class="social-label">📘 Facebook</strong>
-            <a href="https://www.facebook.com/shaine.macatangay" class="social-link">Shaine Macatangay</a>
-          </div>
-          <div class="social-group">
-            <strong class="social-label">📸 Instagram</strong>
-            <a href="https://www.instagram.com/shainemacatangay" class="social-link">@shainemacatangay</a>
-          </div>
-          <div class="social-group">
-            <strong class="social-label">💼 LinkedIn</strong>
-            <a href="https://www.linkedin.com/in/shaine-carla-macatangay-63945325a" class="social-link">/shaine-carla-macatangay-63945325a</a>
-          </div>
-        </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <p>&copy; <span id="current-year"></span> Shaine Carla P. Macatangay. All rights reserved.</p>
-        <p>Designed & developed with passion</p>
+        <!-- 3 Capability Columns (Image 3 Services Style) -->
+        <div class="capabilities-grid">
+          <div class="cap-card">
+            <span class="cap-num">01</span>
+            <span class="cap-accent" aria-hidden="true"></span>
+            <h3>UI/UX &amp; DESIGN SYSTEMS</h3>
+            <p>
+              Editorial grids, accessible contrast, interactive prototyping in Figma, and cohesive
+              visual storytelling across multi-screen academic web applications.
+            </p>
+          </div>
+          <div class="cap-card">
+            <span class="cap-num">02</span>
+            <span class="cap-accent" aria-hidden="true"></span>
+            <h3>FRONTEND &amp; FULL-STACK</h3>
+            <p>
+              Responsive HTML/CSS/JavaScript, React 19 + Vite state flows, and REST integrations with
+              Django REST Framework and Python Flask backends.
+            </p>
+          </div>
+          <div class="cap-card">
+            <span class="cap-num">03</span>
+            <span class="cap-accent" aria-hidden="true"></span>
+            <h3>APPLIED AI INTERFACES</h3>
+            <p>
+              Making machine learning, OpenCV.js vision pipelines, MediaPipe edge detectors, and
+              rule-based KRR models intuitive for everyday users.
+            </p>
+          </div>
+        </div>
+
+        <!-- Repository Audit & Coursework Archive Matrix -->
+        <div class="audit-analytics-grid">
+          <div class="analytics-card">
+            <div class="analytics-header">
+              <span>GITHUB ACTIVITY BREAKDOWN</span>
+              <span class="mono-badge">VERIFIED</span>
+            </div>
+            <div class="bar-metrics">
+              <div class="bar-row">
+                <span class="bar-label">CVLAB.106 (Sole Author)</span>
+                <div class="bar-track"><span class="bar-fill pink" style="width: 100%"></span></div>
+                <span class="bar-val">37 commits</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">CSST-102 Basic ML</span>
+                <div class="bar-track"><span class="bar-fill teal" style="width: 49%"></span></div>
+                <span class="bar-val">18 commits</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">Educational RMS (Upstream)</span>
+                <div class="bar-track"><span class="bar-fill peach" style="width: 38%"></span></div>
+                <span class="bar-val">14 commits</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">Verdantia ML + KRR</span>
+                <div class="bar-track"><span class="bar-fill lime" style="width: 32%"></span></div>
+                <span class="bar-val">12 commits</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">CSST-101 Reasoning</span>
+                <div class="bar-track"><span class="bar-fill teal" style="width: 30%"></span></div>
+                <span class="bar-val">11 commits</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">SHEMBOT v2 (Upstream)</span>
+                <div class="bar-track"><span class="bar-fill pink" style="width: 19%"></span></div>
+                <span class="bar-val">7 PRs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="analytics-card">
+            <div class="analytics-header">
+              <span>COURSEWORK &amp; ARCHIVE REPOS</span>
+              <span class="mono-badge">LSPU BSCS</span>
+            </div>
+            <ul class="archive-list">
+              <li>
+                <div>
+                  <strong>CSST-102 — Basic Machine Learning</strong>
+                  <p>End-to-end housing ML pipeline, classification, confusion matrices &amp; learning curves.</p>
+                </div>
+                <a
+                  href="https://github.com/macatangay-shaine/CSST-102---Basic-Machine-Learning-IS-102"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Python / IPYNB ↗
+                </a>
+              </li>
+              <li>
+                <div>
+                  <strong>CSST-101 — Advance Presentation &amp; Reasoning</strong>
+                  <p>Predicate logic, Travel Planner Assistant, and monotonic vs. non-monotonic reasoning.</p>
+                </div>
+                <a
+                  href="https://github.com/macatangay-shaine/CSST-101---Advance-presentation-and-Reasoning-IS-101"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Python / IPYNB ↗
+                </a>
+              </li>
+              <li>
+                <div>
+                  <strong>Jez OS (`os_simulation` Fork)</strong>
+                  <p>React 18 + FastAPI virtual desktop environment forked for academic study &amp; Vercel preview.</p>
+                </div>
+                <a href="https://jezos.vercel.app" target="_blank" rel="noopener noreferrer">
+                  Vercel ↗
+                </a>
+              </li>
+              <li>
+                <div>
+                  <strong>CSST-104 &amp; CSST-106 Scaffolds + Portfolio v1</strong>
+                  <p>Coursework repositories and initial static site (`macatangay-shaine/web`).</p>
+                </div>
+                <a
+                  href="https://github.com/macatangay-shaine/web"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub ↗
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
       </div>
+    </section>
+
+    <!-- Clean Resume & Hanging Lanyard ID Card Section (Image 2 Inspiration) -->
+    <section id="resume" class="section resume-section" aria-labelledby="resume-heading">
+      <div class="container">
+        <div class="section-bar">
+          <div>
+            <span class="mono-eyebrow">CURRICULUM VITAE</span>
+            <h2 id="resume-heading" class="section-heading">RESUME &amp; CREDENTIALS</h2>
+          </div>
+          <span class="mono-muted">UPDATED FROM GITHUB AUDIT</span>
+        </div>
+
+        <div class="resume-sheet">
+          <!-- Hanging Lanyard + Coral ID Badge (Image 2 signature accent) -->
+          <div class="lanyard-wrap" aria-label="Student developer ID badge">
+            <div class="lanyard-strap" aria-hidden="true">
+              <span>PROFILE</span>
+              <span>PROFILE</span>
+            </div>
+            <div class="lanyard-clip" aria-hidden="true"></div>
+            <div class="starburst-sticker" aria-hidden="true">★</div>
+            <div class="id-card">
+              <div class="id-card-top">
+                <span class="id-chip">BSCS · 4A</span>
+                <span class="id-dot"></span>
+              </div>
+              <div class="id-photo-wrap">
+                <img
+                  src="images/unnamed.jpg"
+                  alt="Shaine Macatangay LSPU College of Computer Studies badge photo"
+                  class="id-photo"
+                />
+              </div>
+              <div class="id-meta">
+                <strong>SHAINE MACATANGAY</strong>
+                <span>ID: LSPU-CS-2026 · IS MAJOR</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="resume-columns">
+            <!-- Left Resume Column -->
+            <div class="resume-col-left">
+              <div class="resume-block">
+                <h3 class="resume-title">Behind the Code</h3>
+                <p>
+                  I’m a 4th-year BS Computer Science student (Major in Information Systems) at
+                  Laguna State Polytechnic University – Santa Cruz Campus, passionate about blending
+                  clean front-end engineering with thoughtful UI/UX design.
+                </p>
+                <p>
+                  Whether designing zero-build computer vision labs or shipping Django + React
+                  notifications in team repositories, my strength lies in making technical tools
+                  calm, fast, and approachable.
+                </p>
+              </div>
+
+              <div class="resume-block">
+                <h3 class="resume-title">Let's Connect</h3>
+                <ul class="contact-pills-list">
+                  <li>
+                    <span class="pill-ico ico-amber" aria-hidden="true">📍</span>
+                    <span>Pagsanjan, Laguna, Philippines</span>
+                  </li>
+                  <li>
+                    <span class="pill-ico ico-coral" aria-hidden="true">✉</span>
+                    <a href="mailto:macatangayshaine34@gmail.com">macatangayshaine34@gmail.com</a>
+                  </li>
+                  <li>
+                    <span class="pill-ico ico-blue" aria-hidden="true">⌥</span>
+                    <a
+                      href="https://github.com/macatangay-shaine"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      github.com/macatangay-shaine
+                    </a>
+                  </li>
+                  <li>
+                    <span class="pill-ico ico-teal" aria-hidden="true">in</span>
+                    <a
+                      href="https://www.linkedin.com/in/shaine-carla-macatangay-63945325a"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      linkedin.com/in/shaine-carla-macatangay
+                    </a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="resume-block">
+                <h3 class="resume-title">Education</h3>
+                <ol class="edu-timeline">
+                  <li>
+                    <span class="edu-year">2023 – Present</span>
+                    <div>
+                      <strong>BS Computer Science (Major in IS)</strong>
+                      <p>Laguna State Polytechnic University – Santa Cruz Campus</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="edu-year">2021 – 2023</span>
+                    <div>
+                      <strong>Senior High School — STEM Strand</strong>
+                      <p>Laguna Senior High School</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="edu-year">2017 – 2021</span>
+                    <div>
+                      <strong>Secondary Education</strong>
+                      <p>Pedro Guevara Memorial National High School</p>
+                    </div>
+                  </li>
+                </ol>
+              </div>
+
+              <div class="resume-block">
+                <h3 class="resume-title">Core Skills</h3>
+                <div class="soft-pills">
+                  <span>UI/UX Design</span>
+                  <span>Prototyping</span>
+                  <span>Responsive Layout</span>
+                  <span>Frontend State</span>
+                  <span>REST Integration</span>
+                  <span>Git Collaboration</span>
+                  <span>Problem Solving</span>
+                </div>
+              </div>
+
+              <div class="resume-block">
+                <h3 class="resume-title">Tools &amp; Stack</h3>
+                <div class="tool-tiles" aria-label="Technical tools and frameworks">
+                  <span class="tool-tile tile-figma" title="Figma">Fg</span>
+                  <span class="tool-tile tile-react" title="React &amp; Vite">Re</span>
+                  <span class="tool-tile tile-js" title="JavaScript ES6+">JS</span>
+                  <span class="tool-tile tile-py" title="Python / Flask / Django">Py</span>
+                  <span class="tool-tile tile-cv" title="OpenCV.js / MediaPipe">CV</span>
+                  <span class="tool-tile tile-bl" title="Blender 3D">Bl</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Resume Column -->
+            <div class="resume-col-right">
+              <div class="resume-block">
+                <h3 class="resume-title">Project Experience</h3>
+                <ol class="exp-timeline">
+                  <li>
+                    <span class="exp-date">11 / 2026</span>
+                    <div class="exp-body">
+                      <h4>CVLAB.106 — PURRCEPTION.sheyn</h4>
+                      <p class="exp-role">Sole Author · Front-End &amp; OpenCV.js Engineer</p>
+                      <ul>
+                        <li>Built 7 browser-based computer vision laboratories with live parameter controls.</li>
+                        <li>Designed draggable collage landing UX and print-ready academic evidence exports.</li>
+                        <li>Automated static deployment to GitHub Pages via GitHub Actions.</li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="exp-date">11 / 2026</span>
+                    <div class="exp-body">
+                      <h4>SHEMBOT v2 — Crowd Counter</h4>
+                      <p class="exp-role">UI/UX &amp; Front-End Contributor (7 Merged PRs)</p>
+                      <ul>
+                        <li>Redesigned the mobile-first camera console HUD for live person counting.</li>
+                        <li>Normalized desktop dashboard density and authored the About &amp; live docs.</li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="exp-date">04 / 2026</span>
+                    <div class="exp-body">
+                      <h4>Educational RMS</h4>
+                      <p class="exp-role">Full-Stack Contributor (14 Upstream Commits)</p>
+                      <ul>
+                        <li>Shipped Django notification signals, 4 alert types, REST APIs, and React bell UI.</li>
+                        <li>Implemented booking modify/history APIs, password reset flow, and saturation charts.</li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="exp-date">12 / 2025</span>
+                    <div class="exp-body">
+                      <h4>Verdantia — Smart Gardening Assistant</h4>
+                      <p class="exp-role">Lead UI/UX &amp; Flask Integrator (EcoCats G10)</p>
+                      <ul>
+                        <li>Built multi-screen Flask templates connecting scikit-learn crop ML &amp; KRR rules.</li>
+                        <li>Designed NPK status indicators, contextual growing tips, and LocalStorage profiles.</li>
+                      </ul>
+                    </div>
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </div>
+
+          <!-- Achievement / Milestone Footer Strip (Image 2 bottom row) -->
+          <div class="resume-milestones">
+            <h3 class="resume-title">Highlights &amp; Focus</h3>
+            <div class="milestone-row">
+              <div class="milestone-item">
+                <span class="milestone-date">10 / 2025</span>
+                <strong>PORTFOLIO v1 LAUNCH</strong>
+                <span>Published initial web portfolio on GitHub Pages</span>
+              </div>
+              <div class="milestone-item">
+                <span class="milestone-date">12 / 2025</span>
+                <strong>VERDANTIA CAPSTONE</strong>
+                <span>Integrated ML + KRR Flask web app for EcoCats G10</span>
+              </div>
+              <div class="milestone-item">
+                <span class="milestone-date">11 / 2026</span>
+                <strong>CV &amp; FULL-STACK SHIPPED</strong>
+                <span>7 CV labs + 21 upstream commits/PRs across team repos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Warm Apricot Split Banner (Image 3 "A SMALL STUDIO FOR BRIGHTER WORLDS") -->
+    <section class="peach-band" aria-labelledby="beyond-heading">
+      <div class="container peach-grid">
+        <div>
+          <span class="mono-eyebrow">BEYOND THE CODE</span>
+          <h2 id="beyond-heading" class="peach-title">
+            HUMAN CLARITY<br />
+            IN EVERY PIXEL.
+          </h2>
+        </div>
+        <div class="peach-copy">
+          <p>
+            Outside of classes and commits, I recharge through reading novels and manga, exploring
+            interface craft, building tiny handmade miniatures, and hanging out with cats—which is
+            how <em>PURRCEPTION</em> got its name.
+          </p>
+          <div class="interest-chips">
+            <span>📚 Literature &amp; Manga</span>
+            <span>🎨 Design Exploration</span>
+            <span>🧶 Craft &amp; Miniatures</span>
+            <span>🐱 Cats</span>
+          </div>
+        </div>
+        <div class="peach-sticker" aria-hidden="true">
+          <svg viewBox="0 0 120 120" width="110" height="110" fill="none">
+            <circle cx="60" cy="60" r="52" fill="#FAF8F3" stroke="#16181D" stroke-width="3" />
+            <path d="M35 45 L42 26 L55 39" fill="#FAF8F3" stroke="#16181D" stroke-width="3" stroke-linejoin="round" />
+            <path d="M85 45 L78 26 L65 39" fill="#FAF8F3" stroke="#16181D" stroke-width="3" stroke-linejoin="round" />
+            <circle cx="48" cy="58" r="4" fill="#16181D" />
+            <circle cx="72" cy="58" r="4" fill="#16181D" />
+            <path d="M55 67 Q60 72 65 67" stroke="#EE4B82" stroke-width="3" stroke-linecap="round" />
+            <rect x="38" y="51" width="20" height="14" rx="4" stroke="#16181D" stroke-width="2.5" />
+            <rect x="62" y="51" width="20" height="14" rx="4" stroke="#16181D" stroke-width="2.5" />
+            <line x1="58" y1="58" x2="62" y2="58" stroke="#16181D" stroke-width="2.5" />
+          </svg>
+          <span class="sticker-note">Good interfaces always find people.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA Band (Image 3 "LET'S MAKE SOMETHING BOLD.") -->
+    <section id="contact" class="section contact-band" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div>
+          <span class="mono-eyebrow">CONTACT</span>
+          <h2 id="contact-heading" class="contact-title">
+            LET’S BUILD<br />
+            SOMETHING<br />
+            BOLD<span class="accent-dot" aria-hidden="true">.</span>
+          </h2>
+        </div>
+
+        <div class="contact-panel">
+          <p class="contact-lead">
+            Open to front-end internships, UI/UX collaborations, and software engineering roles.
+            Reach out directly or inspect my code on GitHub.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:macatangayshaine34@gmail.com" class="btn btn-dark">
+              <span>Email Shaine</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <button type="button" class="btn btn-outline" id="copy-email-btn" data-email="macatangayshaine34@gmail.com">
+              <span>Copy Email</span>
+            </button>
+          </div>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+
+          <div class="social-grid">
+            <a
+              href="https://github.com/macatangay-shaine"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <span>GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/shaine-carla-macatangay-63945325a"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <span>LinkedIn</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              href="https://www.instagram.com/shainemacatangay"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <span>Instagram</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              href="https://www.facebook.com/shaine.macatangay"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <span>Facebook</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>SHAINE / DEV</strong>
+        <span>Front-End Developer &amp; UI/UX Designer · Pagsanjan, Laguna</span>
+      </div>
+      <div class="footer-links">
+        <a href="#selected-work">Work</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="#resume">Resume</a>
+        <a href="https://github.com/macatangay-shaine" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="current-year"></span> Shaine Carla P. Macatangay.</p>
     </div>
   </footer>
 
-  <script>
-    // Update current year
-    document.getElementById('current-year').textContent = new Date().getFullYear();
-    
-    // Header scroll effect
-    const header = document.querySelector('.site-header');
-    const handleScroll = () => {
-      header.classList.toggle('scrolled', window.scrollY > 20);
-    };
-    window.addEventListener('scroll', handleScroll);
-    handleScroll();
+  <!-- Quick-Inspect Modal for Selected Work '+' Buttons -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div
+      class="modal-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-head">
+        <span class="mono-tag" id="modal-tag">PROJECT SNAPSHOT</span>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+          ×
+        </button>
+      </div>
+      <h3 id="modal-title" class="modal-title"></h3>
+      <p id="modal-summary" class="modal-summary"></p>
+      <div class="modal-meta">
+        <div>
+          <span class="mono-label">ROLE &amp; COMMITS</span>
+          <p id="modal-role"></p>
+        </div>
+        <div>
+          <span class="mono-label">TECH STACK</span>
+          <p id="modal-stack"></p>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <a id="modal-jump" href="#case-studies" class="btn btn-dark btn-sm">Jump to Case Study ↓</a>
+        <a id="modal-live" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+          Open Link ↗
+        </a>
+      </div>
+    </div>
+  </div>
 
-    // Smooth scroll for navigation links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-          target.scrollIntoView({
-            behavior: 'smooth',
-            block: 'start'
-          });
-        }
-      });
-    });
-
-    // Intersection Observer for animations
-    const observerOptions = {
-      threshold: 0.1,
-      rootMargin: '0px 0px -50px 0px'
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('animate-in');
-        }
-      });
-    }, observerOptions);
-
-    // Observe elements for animation
-    document.querySelectorAll('.project-card, .timeline-item, .interest-item').forEach(el => {
-      observer.observe(el);
-    });
-  </script>
+  <script src="app.js"></script>
 </body>
 </html>
