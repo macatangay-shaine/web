@@ -1,56 +1,55 @@
 (() => {
   'use strict';
 
-  const PROJECT_DATA = {
-    cvlab: {
-      tag: 'CASE STUDY 01 · SOLE AUTHOR',
-      title: 'CVLAB.106 — PURRCEPTION.SHEYN',
-      summary:
-        'A zero-build browser computer vision lab portfolio covering 7 CSST106 modules (image manipulation, edge detection, histogram equalization, feature detection, PCA & eigenfaces, YOLO11 detection, and segmentation) with live OpenCV.js processing.',
-      role: 'Sole Designer & Developer (37 commits, GitHub Actions CI/CD)',
-      stack: 'HTML5, CSS3, Vanilla JS, OpenCV.js, GitHub Pages',
-      jump: '#case-study-01',
-      live: 'https://macatangay-shaine.github.io/cvlab-106-purrception-sheyn/'
-    },
+  const CASE_STUDIES = {
     edrms: {
-      tag: 'CASE STUDY 02 · FULL-STACK CONTRIBUTOR',
+      tag: 'CASE STUDY // 01 · FULL-STACK SYSTEMS',
       title: 'EDUCATIONAL RMS',
-      summary:
-        'Campus room scheduling, equipment management, and capacity simulation platform. Built the end-to-end notification engine (Django signals, 4 alert types, REST APIs, React navbar bell), booking modify/history APIs, password reset flow, and saturation comparison UI.',
-      role: 'Full-Stack Contributor (14 upstream commits on somarjez/educational-rms)',
-      stack: 'React 19, Vite, Zustand, Axios, Django 6, DRF, PostgreSQL',
-      jump: '#case-study-02',
-      live: 'https://educational-rms.vercel.app'
+      problem:
+        'Campus room scheduling and lab equipment reservations suffered from approval delays, missing status alerts, and zero visibility comparing simulated demand scenarios against actual equipment utilization.',
+      role:
+        'Full-Stack Contributor (14 commits merged upstream on somarjez/educational-rms): built Django Notification signals (4 alert types), REST APIs, React navbar bell panel, booking modify/history APIs, password reset flow, and saturation comparison UI.',
+      stack: 'React 19, Vite, Zustand, Axios, Django 6, Django REST Framework, PostgreSQL',
+      outcome:
+        'Shipped end-to-end notification, authentication recovery, and simulation audit features live in production.',
+      live: 'https://educational-rms.vercel.app',
+      repo: 'https://github.com/somarjez/educational-rms'
     },
     shembot: {
-      tag: 'CASE STUDY 03 · UI/UX CONSOLE LEAD',
+      tag: 'CASE STUDY // 02 · EDGE VISION UI',
       title: 'SHEMBOT v2 — CROWD COUNTER',
-      summary:
-        'Privacy-preserving, on-device browser people counter running MediaPipe EfficientDet-Lite0 + PoseLandmarker locally with zero frame uploads. Redesigned the camera console interface and normalized desktop dashboard density across 7 merged upstream PRs.',
-      role: 'UI/UX & Front-End Contributor (7 merged PRs to kristel1016/Shembot-v.2)',
-      stack: 'JavaScript, HTML5, CSS3, MediaPipe TFLite, Python / ONNX',
-      jump: '#case-study-03',
-      live: 'https://macatangay-shaine.github.io/Shembot-v.2/'
+      problem:
+        'Real-time crowd monitoring apps often upload camera streams to remote servers—raising privacy concerns—while cluttered diagnostics fail across mobile and desktop screens.',
+      role:
+        'UI/UX & Front-End Contributor (7 merged PRs on kristel1016/Shembot-v.2): redesigned the live camera console interface, normalized desktop dashboard density, and authored the About & deployment documentation.',
+      stack: 'JavaScript, HTML5, CSS3, MediaPipe EfficientDet-Lite0, PoseLandmarker, Python / ONNX',
+      outcome:
+        'Privacy-first browser counter processing locally at 31.64 CPU FPS (TFLite path) with zero uploaded camera frames.',
+      live: 'https://macatangay-shaine.github.io/Shembot-v.2/',
+      repo: 'https://github.com/kristel1016/Shembot-v.2'
     },
     verdantia: {
-      tag: 'CASE STUDY 04 · ML + KRR CAPSTONE',
+      tag: 'CASE STUDY // 03 · ML + KRR CAPSTONE',
       title: 'VERDANTIA — SMART GARDENING',
-      summary:
-        'Academic capstone for EcoCats G10 pairing a scikit-learn crop recommendation model with rule-based plant health reasoning inside a multi-screen Flask web app featuring NPK status pills, tooltips, and LocalStorage profiles.',
-      role: 'Lead UI/UX & Flask Integrator (12 commits)',
-      stack: 'Python, Flask, scikit-learn, NumPy, Pandas, HTML/CSS/JS',
-      jump: '#case-study-04',
-      live: 'https://github.com/macatangay-shaine/Final-Project-ML-KRR-1AY2526---Verdantia---EcoCats---G10'
+      problem:
+        'Home gardeners struggle to interpret raw soil nutrient readings (N, P, K, pH) and weather inputs, while standalone ML classifiers rarely explain plant health conditions.',
+      role:
+        'Lead UI/UX & Flask Integrator (12 commits, EcoCats Group 10): built multi-screen Flask templates (landing, mode selector, standalone recommendation & advisor views), NPK status badges, tooltips, contextual care tips, and LocalStorage profiles.',
+      stack: 'Python 3.10+, Flask, scikit-learn, NumPy, Pandas, Jinja2, HTML/CSS/JS',
+      outcome:
+        'Unified crop recommendation (crop_model.pkl) and rule-based diagnosis (utils/rules.py) into an approachable academic web app.',
+      live: 'https://github.com/macatangay-shaine/Final-Project-ML-KRR-1AY2526---Verdantia---EcoCats---G10',
+      repo: 'https://github.com/macatangay-shaine/Final-Project-ML-KRR-1AY2526---Verdantia---EcoCats---G10'
     }
   };
 
-  // Current year
+  // Copyright year
   const yearEl = document.getElementById('current-year');
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());
   }
 
-  // Mobile navigation drawer
+  // Mobile navigation toggle
   const menuToggle = document.querySelector('.menu-toggle');
   const primaryNav = document.getElementById('primary-nav');
 
@@ -62,8 +61,8 @@
 
   if (menuToggle && primaryNav) {
     menuToggle.addEventListener('click', () => {
-      const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
-      setMenuOpen(!isOpen);
+      const open = menuToggle.getAttribute('aria-expanded') === 'true';
+      setMenuOpen(!open);
     });
 
     primaryNav.querySelectorAll('a').forEach((link) => {
@@ -71,89 +70,58 @@
     });
   }
 
-  // Case study filter tabs
-  const filterButtons = document.querySelectorAll('.filter-pill');
-  const caseCards = document.querySelectorAll('.case-spread');
-
-  filterButtons.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const filter = btn.dataset.filter || 'all';
-
-      filterButtons.forEach((b) => {
-        const active = b === btn;
-        b.classList.toggle('is-active', active);
-        b.setAttribute('aria-selected', String(active));
-      });
-
-      caseCards.forEach((card) => {
-        const match = filter === 'all' || card.dataset.category === filter;
-        card.classList.toggle('is-hidden', !match);
-        if (match) {
-          card.classList.add('is-visible');
-        }
-      });
-    });
-  });
-
-  // Quick-inspect modal
-  const modalBackdrop = document.getElementById('project-modal');
-  const modalClose = document.getElementById('modal-close');
+  // Case study inspector modal
+  const backdrop = document.getElementById('project-modal');
+  const closeBtn = document.getElementById('modal-close');
   const modalTag = document.getElementById('modal-tag');
   const modalTitle = document.getElementById('modal-title');
-  const modalSummary = document.getElementById('modal-summary');
+  const modalProblem = document.getElementById('modal-problem');
   const modalRole = document.getElementById('modal-role');
   const modalStack = document.getElementById('modal-stack');
-  const modalJump = document.getElementById('modal-jump');
+  const modalOutcome = document.getElementById('modal-outcome');
   const modalLive = document.getElementById('modal-live');
+  const modalRepo = document.getElementById('modal-repo');
   let lastTrigger = null;
 
   const openModal = (key, triggerEl) => {
-    const data = PROJECT_DATA[key];
-    if (!data || !modalBackdrop) return;
+    const study = CASE_STUDIES[key];
+    if (!study || !backdrop) return;
 
     lastTrigger = triggerEl || null;
-    modalTag.textContent = data.tag;
-    modalTitle.textContent = data.title;
-    modalSummary.textContent = data.summary;
-    modalRole.textContent = data.role;
-    modalStack.textContent = data.stack;
-    modalJump.setAttribute('href', data.jump);
-    modalLive.setAttribute('href', data.live);
+    modalTag.textContent = study.tag;
+    modalTitle.textContent = study.title;
+    modalProblem.textContent = study.problem;
+    modalRole.textContent = study.role;
+    modalStack.textContent = study.stack;
+    modalOutcome.textContent = study.outcome;
+    modalLive.setAttribute('href', study.live);
+    modalRepo.setAttribute('href', study.repo);
 
-    modalBackdrop.hidden = false;
+    backdrop.hidden = false;
     document.body.style.overflow = 'hidden';
-    modalClose.focus();
+    closeBtn.focus();
   };
 
   const closeModal = () => {
-    if (!modalBackdrop || modalBackdrop.hidden) return;
-    modalBackdrop.hidden = true;
+    if (!backdrop || backdrop.hidden) return;
+    backdrop.hidden = true;
     document.body.style.overflow = '';
     if (lastTrigger && typeof lastTrigger.focus === 'function') {
       lastTrigger.focus();
     }
   };
 
-  document.querySelectorAll('.card-expand-btn').forEach((btn) => {
+  document.querySelectorAll('.card-plus-btn').forEach((btn) => {
     btn.addEventListener('click', () => openModal(btn.dataset.project, btn));
   });
 
-  if (modalClose) {
-    modalClose.addEventListener('click', closeModal);
+  if (closeBtn) {
+    closeBtn.addEventListener('click', closeModal);
   }
 
-  if (modalJump) {
-    modalJump.addEventListener('click', () => {
-      // Reset filter to All so the target case study is always visible when jumped to
-      const allBtn = document.querySelector('.filter-pill[data-filter="all"]');
-      if (allBtn) allBtn.click();
-      closeModal();
-    });
-  }
-
-  if (modalBackdrop) {
-    modalBackdrop.addEventListener('click', (event) => {
-      if (event.target === modalBackdrop) closeModal();
+  if (backdrop) {
+    backdrop.addEventListener('click', (event) => {
+      if (event.target === backdrop) closeModal();
     });
   }
 
@@ -164,7 +132,7 @@
     }
   });
 
-  // Copy email micro-interaction
+  // Copy email button
   const copyBtn = document.getElementById('copy-email-btn');
   const copyStatus = document.getElementById('copy-status');
 
@@ -182,14 +150,14 @@
           document.execCommand('copy');
           temp.remove();
         }
-        copyStatus.textContent = `Copied ${email} to clipboard.`;
+        copyStatus.textContent = `Copied ${email}`;
       } catch {
         copyStatus.textContent = `Email: ${email}`;
       }
     });
   }
 
-  // Scroll reveal animation
+  // Scroll reveal
   const revealEls = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(
