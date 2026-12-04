@@ -35,6 +35,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 68px;
+  overflow-x: clip;
 }
 
 body {
@@ -43,7 +44,16 @@ body {
   color: var(--ink);
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+.hero-grid > *,
+.projects-grid > *,
+.skills-grid > *,
+.about-grid > *,
+.contact-grid > *,
+.archive-row > * {
+  min-width: 0;
 }
 
 a {
@@ -233,6 +243,10 @@ button {
   width: 100%;
 }
 
+.nav-link-mobile-cta {
+  display: none;
+}
+
 .header-cta {
   display: inline-flex;
   align-items: center;
@@ -389,7 +403,7 @@ button {
 .mecha-hero-svg {
   position: relative;
   z-index: 2;
-  width: min(390px, 92%);
+  width: min(410px, 88%);
   height: auto;
 }
 
@@ -404,13 +418,13 @@ button {
 
 .hero-note {
   position: absolute;
-  right: 6px;
-  bottom: 28px;
+  right: 8px;
+  bottom: 18px;
   z-index: 4;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  transform: rotate(-5deg);
+  transform: rotate(-4deg);
 }
 
 /* ==========================================================================
@@ -977,14 +991,14 @@ button {
   gap: 0.75rem;
 }
 
-/* Subtle Reveal Animation */
-.reveal {
+/* Subtle Reveal Animation (progressive enhancement only) */
+.js-reveal .reveal {
   opacity: 0;
   transform: translateY(12px);
   transition: opacity 0.45s var(--ease), transform 0.45s var(--ease);
 }
 
-.reveal.is-visible {
+.js-reveal .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -1032,7 +1046,14 @@ button {
   }
 
   .header-inner {
-    grid-template-columns: 1fr auto auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .header-cta {
+    display: none;
   }
 
   .menu-toggle {
@@ -1057,6 +1078,19 @@ button {
     display: flex;
   }
 
+  .nav-link-mobile-cta {
+    display: inline-block;
+    margin-top: 0.25rem;
+    padding: 0.5rem 0.9rem;
+    background: var(--ink);
+    color: var(--stone);
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
   .archive-row {
     grid-template-columns: 1fr;
     gap: 0.35rem;
@@ -1072,8 +1106,20 @@ button {
     width: calc(100% - 1.75rem);
   }
 
-  .header-cta {
-    display: none;
+  .hero {
+    padding: 2.25rem 0 2.5rem;
+  }
+
+  .hero-stage {
+    min-height: 340px;
+    padding-top: 4.5rem;
+  }
+
+  .hero-note {
+    position: static;
+    margin-top: 0.5rem;
+    align-items: center;
+    text-align: center;
   }
 
   .modal-grid {

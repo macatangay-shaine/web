@@ -157,19 +157,20 @@
     });
   }
 
-  // Scroll reveal
+  // Scroll reveal (progressive enhancement)
   const revealEls = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
+    document.documentElement.classList.add('js-reveal');
     const observer = new IntersectionObserver(
       (entries, obs) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
+          if (entry.isIntersecting || entry.boundingClientRect.top < window.innerHeight) {
             entry.target.classList.add('is-visible');
             obs.unobserve(entry.target);
           }
         });
       },
-      { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
+      { threshold: 0.05, rootMargin: '0px 0px 40px 0px' }
     );
     revealEls.forEach((el) => observer.observe(el));
   } else {
