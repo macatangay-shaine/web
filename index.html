@@ -17,7 +17,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="style.css?v=4" />
+  <link rel="stylesheet" href="style.css?v=5" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -111,8 +111,8 @@
           </div>
         </div>
 
-        <!-- Right Column: Mecha-Illustrative Visual + Blueprint Guides & Margin Notes -->
-        <div class="hero-stage" aria-label="Technical mecha illustration and blueprint schematic">
+        <!-- Right Column: Crouching Cat Visual + Blueprint Guides & Margin Notes -->
+        <div class="hero-stage" aria-label="Crouching black cat illustration and blueprint schematic">
           <!-- Blueprint Coordinate Block -->
           <div class="blueprint-meta" aria-hidden="true">
             <span class="mono-label">SHAINE / 01</span>
@@ -144,116 +144,164 @@
           <!-- Blueprint Guide SVG Overlay -->
           <svg class="blueprint-svg" viewBox="0 0 520 480" fill="none" aria-hidden="true">
             <!-- Warm Peach Focal Circle -->
-            <circle cx="260" cy="240" r="176" fill="#F3B582" />
+            <circle cx="260" cy="245" r="174" fill="#F3B582" />
             <!-- Blueprint Orbit & Guide Lines -->
-            <circle cx="260" cy="240" r="208" stroke="#1A1D20" stroke-width="1" stroke-dasharray="5 5" opacity="0.42" />
-            <line x1="20" y1="240" x2="500" y2="240" stroke="#1A1D20" stroke-width="1" opacity="0.24" />
-            <line x1="260" y1="16" x2="260" y2="464" stroke="#1A1D20" stroke-width="1" opacity="0.24" />
+            <circle cx="260" cy="245" r="206" stroke="#1A1D20" stroke-width="1" stroke-dasharray="5 5" opacity="0.42" />
+            <line x1="20" y1="322" x2="500" y2="322" stroke="#1A1D20" stroke-width="1.2" opacity="0.45" />
+            <line x1="260" y1="16" x2="260" y2="464" stroke="#1A1D20" stroke-width="1" opacity="0.22" />
             <!-- Target Reticle -->
-            <circle cx="426" cy="145" r="14" stroke="#1A1D20" stroke-width="1.2" />
-            <line x1="406" y1="145" x2="446" y2="145" stroke="#1A1D20" stroke-width="1.2" />
-            <line x1="426" y1="125" x2="426" y2="165" stroke="#1A1D20" stroke-width="1.2" />
+            <circle cx="430" cy="142" r="14" stroke="#1A1D20" stroke-width="1.2" />
+            <line x1="410" y1="142" x2="450" y2="142" stroke="#1A1D20" stroke-width="1.2" />
+            <line x1="430" y1="122" x2="430" y2="162" stroke="#1A1D20" stroke-width="1.2" />
             <!-- Corner Blueprint Bracket -->
             <path d="M56 392 L56 416 L80 416" stroke="#1A1D20" stroke-width="1.2" opacity="0.55" />
           </svg>
 
-          <!-- Original Mecha-Illustrative Character SVG -->
+          <!-- Crouching Black Cat Illustration (inspired by user reference) -->
           <svg
-            class="mecha-hero-svg"
-            viewBox="0 0 420 440"
+            class="cat-hero-svg"
+            viewBox="0 0 460 320"
             role="img"
-            aria-label="Stylized mecha-visor developer character illustration"
+            aria-label="Cute crouching black cat with golden eyes and pink inner ears"
           >
-            <!-- Cable lines -->
-            <path d="M128 245 C75 260, 62 325, 118 355" stroke="#1A1D20" stroke-width="4" fill="none" />
-            <path d="M135 260 C92 275, 86 330, 128 348" stroke="#E76F51" stroke-width="2.5" fill="none" />
+            <defs>
+              <radialGradient id="catFurBody" cx="55%" cy="32%" r="68%">
+                <stop offset="0%" stop-color="#32353B" />
+                <stop offset="55%" stop-color="#191B1F" />
+                <stop offset="100%" stop-color="#0E0F12" />
+              </radialGradient>
+              <radialGradient id="catFurHead" cx="46%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="#2E3137" />
+                <stop offset="60%" stop-color="#17191D" />
+                <stop offset="100%" stop-color="#0D0E11" />
+              </radialGradient>
+              <linearGradient id="catEarPinkL" x1="25%" y1="0%" x2="85%" y2="100%">
+                <stop offset="0%" stop-color="#F7B3B7" />
+                <stop offset="60%" stop-color="#E28B91" />
+                <stop offset="100%" stop-color="#A85B63" />
+              </linearGradient>
+              <linearGradient id="catEarPinkR" x1="75%" y1="0%" x2="15%" y2="100%">
+                <stop offset="0%" stop-color="#F7B3B7" />
+                <stop offset="60%" stop-color="#E28B91" />
+                <stop offset="100%" stop-color="#A85B63" />
+              </linearGradient>
+              <radialGradient id="catEyeGold" cx="48%" cy="40%" r="58%">
+                <stop offset="0%" stop-color="#FFE066" />
+                <stop offset="55%" stop-color="#FFB703" />
+                <stop offset="100%" stop-color="#E07A00" />
+              </radialGradient>
+              <filter id="catShadow" x="-10%" y="-10%" width="120%" height="130%">
+                <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#1A1D20" flood-opacity="0.28" />
+              </filter>
+            </defs>
 
-            <!-- Jacket / Torso (Electric Cyan) -->
-            <path
-              d="M142 238 L278 238 L302 360 L124 360 Z"
-              fill="#5CE1E6"
-              stroke="#1A1D20"
-              stroke-width="3.5"
-              stroke-linejoin="round"
-            />
-            <!-- Jacket Collar & Tech Zippers -->
-            <path d="M156 238 L210 282 L264 238" fill="#E8E6DF" stroke="#1A1D20" stroke-width="3" />
-            <line x1="210" y1="282" x2="210" y2="360" stroke="#1A1D20" stroke-width="3" />
-            <rect x="234" y="295" width="38" height="22" rx="3" fill="#E8E6DF" stroke="#1A1D20" stroke-width="2.5" />
-            <line x1="241" y1="306" x2="265" y2="306" stroke="#E76F51" stroke-width="3" />
+            <!-- Soft Ground Shadow -->
+            <ellipse cx="228" cy="268" rx="184" ry="12" fill="#1A1D20" opacity="0.18" />
 
-            <!-- Peace-Sign Robotic Left Arm -->
+            <!-- Curled Tail on the Right -->
             <path
-              d="M145 258 L92 225 L108 188 L156 226"
-              fill="#E8E6DF"
-              stroke="#1A1D20"
-              stroke-width="3.5"
-              stroke-linejoin="round"
-            />
-            <!-- Mechanical Hand + Peace Fingers -->
-            <rect x="74" y="158" width="42" height="38" rx="8" fill="#E8E6DF" stroke="#1A1D20" stroke-width="3.5" />
-            <path
-              d="M84 158 L74 106 C73 100, 84 98, 86 105 L96 154"
-              fill="#E8E6DF"
-              stroke="#1A1D20"
-              stroke-width="3.5"
+              d="M342 248 C382 254, 428 242, 434 196 C438 168, 412 152, 396 172 C386 184, 394 218, 356 226 Z"
+              fill="url(#catFurBody)"
             />
             <path
-              d="M100 156 L112 104 C114 98, 125 101, 122 108 L110 158"
-              fill="#E8E6DF"
-              stroke="#1A1D20"
-              stroke-width="3.5"
+              d="M352 244 C394 246, 424 232, 426 196 C428 178, 414 170, 405 182"
+              stroke="#2F3339"
+              stroke-width="6"
+              stroke-linecap="round"
+              fill="none"
+              opacity="0.55"
             />
-            <circle cx="95" cy="176" r="5" fill="#E76F51" stroke="#1A1D20" stroke-width="2" />
 
-            <!-- Mecha Helmet Shell (Warm Peach & Stone) -->
+            <!-- Hunched Rounded Back / Haunch -->
             <path
-              d="M126 142 C126 68, 304 68, 304 142 L300 222 C298 248, 272 260, 215 260 C158 260, 130 246, 126 222 Z"
-              fill="#F3B582"
-              stroke="#1A1D20"
-              stroke-width="4"
+              d="M128 136 C168 68, 294 64, 344 134 C372 174, 376 238, 360 264 L110 264 C96 232, 102 178, 128 136 Z"
+              fill="url(#catFurBody)"
+              filter="url(#catShadow)"
             />
-            <!-- Helmet Crown Plate -->
+
+            <!-- Subtle Rim Highlight on Back -->
             <path
-              d="M168 84 L262 84 L274 114 L156 114 Z"
-              fill="#E8E6DF"
-              stroke="#1A1D20"
+              d="M168 96 C216 74, 282 78, 326 122"
+              stroke="#3F434B"
+              stroke-width="8"
+              stroke-linecap="round"
+              fill="none"
+              opacity="0.45"
+            />
+
+            <!-- Head Base (Wide Cute Loaf Shape) -->
+            <path
+              d="M72 212 C68 150, 118 118, 178 120 C244 122, 286 154, 282 214 C280 250, 244 264, 176 264 C108 264, 74 250, 72 212 Z"
+              fill="url(#catFurHead)"
+            />
+
+            <!-- Left Ear (Outer + Pink Inner) -->
+            <path
+              d="M78 172 C70 132, 74 96, 86 76 C94 64, 110 72, 134 94 C150 108, 162 122, 166 134 Z"
+              fill="url(#catFurHead)"
+            />
+            <path
+              d="M88 158 C84 130, 86 104, 94 90 C102 86, 116 98, 138 122 C122 132, 102 146, 88 158 Z"
+              fill="url(#catEarPinkL)"
+            />
+            <path
+              d="M90 156 C92 140, 96 124, 104 114"
+              stroke="#191B1F"
               stroke-width="3"
-              stroke-linejoin="round"
+              stroke-linecap="round"
+              opacity="0.35"
             />
-            <text
-              x="215"
-              y="105"
-              text-anchor="middle"
-              font-family="JetBrains Mono, monospace"
-              font-size="11"
-              font-weight="700"
-              fill="#1A1D20"
-            >
-              SHAINE.01
-            </text>
 
-            <!-- Side Ear Modules -->
-            <rect x="106" y="144" width="24" height="58" rx="10" fill="#E8E6DF" stroke="#1A1D20" stroke-width="3.5" />
-            <circle cx="118" cy="173" r="6" fill="#E76F51" stroke="#1A1D20" stroke-width="2" />
-            <rect x="300" y="144" width="24" height="58" rx="10" fill="#E8E6DF" stroke="#1A1D20" stroke-width="3.5" />
-            <circle cx="312" cy="173" r="6" fill="#5CE1E6" stroke="#1A1D20" stroke-width="2" />
+            <!-- Right Ear (Outer + Pink Inner) -->
+            <path
+              d="M196 136 C214 118, 240 100, 260 94 C272 90, 280 102, 278 134 C276 158, 272 178, 264 194 Z"
+              fill="url(#catFurHead)"
+            />
+            <path
+              d="M214 136 C230 120, 248 110, 260 108 C266 116, 264 140, 256 168 C242 156, 226 144, 214 136 Z"
+              fill="url(#catEarPinkR)"
+            />
 
-            <!-- Dark Visor Screen -->
-            <rect x="148" y="132" width="134" height="96" rx="22" fill="#1A1D20" stroke="#1A1D20" stroke-width="3" />
-            <!-- Glowing Cyan Eyes -->
-            <ellipse cx="188" cy="180" rx="11" ry="15" fill="#5CE1E6" />
-            <ellipse cx="242" cy="180" rx="11" ry="15" fill="#5CE1E6" />
-            <path d="M206 196 Q215 204 224 196" stroke="#5CE1E6" stroke-width="3" stroke-linecap="round" fill="none" />
+            <!-- Big Golden-Amber Eyes -->
+            <!-- Left Eye -->
+            <g class="cat-eye">
+              <ellipse cx="122" cy="216" rx="28" ry="30" fill="url(#catEyeGold)" />
+              <ellipse cx="116" cy="216" rx="16" ry="24" fill="#0B0C0E" />
+              <circle cx="110" cy="205" r="5.5" fill="#FFFFFF" />
+              <circle cx="123" cy="225" r="2.2" fill="#FFFFFF" opacity="0.7" />
+            </g>
 
-            <!-- Antenna Fin -->
-            <path d="M286 96 L316 64 L322 72 L296 106" fill="#E76F51" stroke="#1A1D20" stroke-width="3" />
+            <!-- Right Eye -->
+            <g class="cat-eye">
+              <ellipse cx="218" cy="218" rx="30" ry="31" fill="url(#catEyeGold)" />
+              <ellipse cx="211" cy="218" rx="17" ry="25" fill="#0B0C0E" />
+              <circle cx="204" cy="206" r="6" fill="#FFFFFF" />
+              <circle cx="219" cy="228" r="2.3" fill="#FFFFFF" opacity="0.7" />
+            </g>
 
-            <!-- Lower Tech Boots / Stand Base -->
-            <rect x="144" y="360" width="52" height="36" rx="6" fill="#E8E6DF" stroke="#1A1D20" stroke-width="3.5" />
-            <rect x="230" y="360" width="52" height="36" rx="6" fill="#E8E6DF" stroke="#1A1D20" stroke-width="3.5" />
-            <line x1="144" y1="382" x2="196" y2="382" stroke="#E76F51" stroke-width="4" />
-            <line x1="230" y1="382" x2="282" y2="382" stroke="#E76F51" stroke-width="4" />
+            <!-- Cute Crouching Front Paws Resting Flat -->
+            <!-- Left Paw -->
+            <path
+              d="M36 264 C38 242, 62 232, 96 234 C118 236, 130 248, 130 264 Z"
+              fill="url(#catFurHead)"
+            />
+            <path d="M62 264 L64 252 M86 264 L86 251" stroke="#08090B" stroke-width="2" stroke-linecap="round" opacity="0.65" />
+
+            <!-- Right Paw -->
+            <path
+              d="M206 264 C208 240, 240 230, 278 234 C300 236, 312 248, 312 264 Z"
+              fill="url(#catFurHead)"
+            />
+            <path d="M242 264 L242 252 M268 264 L266 251" stroke="#08090B" stroke-width="2" stroke-linecap="round" opacity="0.65" />
+
+            <!-- Subtle Nose Hint -->
+            <ellipse cx="164" cy="238" rx="4.5" ry="2.5" fill="#2B2E35" />
+
+            <!-- Delicate Curved Whiskers -->
+            <path d="M84 228 Q50 222 24 232" stroke="#4D525C" stroke-width="1.4" fill="none" stroke-linecap="round" opacity="0.7" />
+            <path d="M82 236 Q48 236 20 248" stroke="#4D525C" stroke-width="1.3" fill="none" stroke-linecap="round" opacity="0.6" />
+            <path d="M238 230 Q284 218 324 226" stroke="#4D525C" stroke-width="1.4" fill="none" stroke-linecap="round" opacity="0.7" />
+            <path d="M240 238 Q286 232 330 242" stroke="#4D525C" stroke-width="1.3" fill="none" stroke-linecap="round" opacity="0.6" />
           </svg>
 
           <!-- Handwritten Margin Note + Curved Arrow -->
@@ -262,7 +310,7 @@
               <path d="M46 30 C28 24, 18 16, 10 8" stroke="#1A1D20" stroke-width="1.8" stroke-linecap="round" />
               <path d="M9 18 L9 7 L20 10" stroke="#1A1D20" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
-            <span>SAME CURIOSITY,<br />SHARPER SYSTEMS.</span>
+            <span>LOOK CLEVER,<br />BUILD CLEAN.</span>
           </div>
         </div>
       </div>
@@ -647,20 +695,22 @@
         </div>
 
         <div class="about-sketch-col">
-          <!-- Crisp Ink Line-Art Mecha Helmet Sketch + Handwritten Margin Note -->
-          <svg class="about-sketch-svg" viewBox="0 0 180 150" fill="none" aria-hidden="true">
+          <!-- Crisp Ink Line-Art Crouching Cat Sketch + Handwritten Margin Note -->
+          <svg class="about-sketch-svg" viewBox="0 0 180 120" fill="none" aria-hidden="true">
             <path
-              d="M36 92 C36 42, 134 42, 134 92 L130 124 L40 124 Z"
+              d="M36 96 C32 68, 46 50, 72 50 C88 50, 98 56, 106 64 C122 52, 146 58, 152 84 C154 92, 162 88, 164 74 C166 64, 156 62, 154 70"
               stroke="#1A1D20"
-              stroke-width="2.4"
+              stroke-width="2.2"
+              stroke-linecap="round"
               stroke-linejoin="round"
             />
-            <rect x="48" y="72" width="74" height="42" rx="12" stroke="#1A1D20" stroke-width="2.2" />
-            <circle cx="72" cy="92" r="4" fill="#1A1D20" />
-            <circle cx="98" cy="92" r="4" fill="#1A1D20" />
-            <rect x="24" y="82" width="14" height="28" rx="6" stroke="#1A1D20" stroke-width="2" />
-            <rect x="132" y="82" width="14" height="28" rx="6" stroke="#1A1D20" stroke-width="2" />
-            <path d="M58 56 L112 56" stroke="#1A1D20" stroke-width="2" />
+            <path d="M40 62 L38 36 L58 50" stroke="#1A1D20" stroke-width="2.2" stroke-linejoin="round" />
+            <path d="M84 52 L102 38 L104 62" stroke="#1A1D20" stroke-width="2.2" stroke-linejoin="round" />
+            <circle cx="58" cy="76" r="8.5" stroke="#1A1D20" stroke-width="2" />
+            <circle cx="88" cy="76" r="8.5" stroke="#1A1D20" stroke-width="2" />
+            <circle cx="56" cy="76" r="4" fill="#1A1D20" />
+            <circle cx="86" cy="76" r="4" fill="#1A1D20" />
+            <line x1="22" y1="96" x2="156" y2="96" stroke="#1A1D20" stroke-width="2" stroke-linecap="round" />
           </svg>
           <p class="margin-note about-note" aria-hidden="true">
             GOOD INTERFACES<br />ALWAYS FIND PEOPLE.
@@ -811,6 +861,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
